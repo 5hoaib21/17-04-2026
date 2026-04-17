@@ -11,12 +11,22 @@ const BookDetails = () => {
   }
   console.log(oneBook, "oneBook from bookdetails");
   const { bookName, image } = oneBook;
+
+  const handleMarkAsReade = (id) => {
+    // Store with id
+    // Where to store
+    // array or collection
+    // if book already exist then show a alert
+    // if book not exist then push to the collection of array
+  };
   return (
-    <div>
+    <div className="">
       <img className="w-[100px]" src={image} alt="" />
       <h5>{bookName}</h5>
-      <button className="btn btn-accent">Read</button>
-      <button className="btn btn-primary">WishList</button>
+      <button onClick={() => handleMarkAsReade(id)} className="btn btn-accent">
+        Mark as Read
+      </button>
+      <button className="btn btn-primary"> Add to WishList</button>
     </div>
   );
 };
